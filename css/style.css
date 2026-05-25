@@ -1,0 +1,2026 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 3000px;
+    perspective: 700px;
+        background-color: #1d222b;
+}
+.sec1{
+width: 100%;
+height: 50px;
+}
+.list1{
+    list-style: none;
+}
+.list1 li{
+    display: inline-block;
+    margin-left: 40px;
+      margin-top: 8px;
+}
+a{
+    text-decoration: none;
+color: white;
+    position: relative;
+}
+a:hover{
+   color: #00F2A9;
+}
+.list1 li a::after { 
+    position: absolute;
+    content: "";
+    width: 2px;
+    height: 0;
+    bottom: 0;
+    left: -8px;
+    opacity: 0;
+    transition: 1s ease-in-out;
+    background: linear-gradient(135deg, #00ffa2 0%, #00a2ff 100%);
+}
+.list1 li a:hover::after { 
+    opacity: 1;
+    height: 100%;
+    margin-left: -5px;
+}
+.list1 li a::before { 
+    position: absolute;
+    content: "";
+    width: 2px;
+    height: 0;
+    top: 0;
+    right: -8px;
+    opacity: 0;
+    transition: 0.7s ease-in-out;
+    background: linear-gradient(135deg, #00F2A9 0%, #00A3FF 100%);
+    margin-left: 7px;
+}
+.list1 li a:hover::before { 
+    opacity: 1;
+    height: 100%;
+}
+/*  */
+/* تنسيق عناصر القائمة الأساسية */
+.list4 > li > a {
+  position: relative; /* مهم عشان يظبط مكان الخطوط حوالين الكلمة */
+  padding: 10px 15px;
+  color: white; /* غير اللون حسب ستايل موقعك */
+  text-decoration: none;
+  display: inline-block;
+  transition: color 0.3s ease;
+  margin-left: -40px;
+}
+
+/* لما الماوس يقف على الكلمة اللون يقلب أحمر */
+.list4 > li > a:hover {
+  color: red;
+}
+
+/* 1. الخطوط الأفقي (فوق وتحت) */
+.list4 > li > a::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-top: 2px solid red;
+  border-bottom: 2px solid red;
+  transform: scaleX(0); 
+  transition: transform 0.8s ease;
+}
+
+
+.list4 > li > a::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-left: 2px solid red;
+  border-right: 2px solid red;
+  transform: scaleY(0); 
+  transition: transform 0.8s ease;
+}
+
+
+.list4 > li:hover > a::before {
+  transform: scaleX(1); /
+}
+
+.list4 > li:hover > a::after {
+  transform: scaleY(1); 
+}
+/*  */
+.list2{
+    list-style: none; 
+    margin-left: 1000px;
+    margin-top: -14px;
+}
+.list2 li{
+    display: inline-block;
+    margin-left: 25px;
+}
+.list2 li a::after { 
+    position: absolute;
+    content: "";
+    width: 2px;
+    height: 0;
+    bottom: 0;
+    left: -8px;
+    opacity: 0;
+    transition: 1s ease-in-out;
+    background: linear-gradient(135deg, #00ffa2 0%, #00a2ff 100%);
+}
+
+.list2 li a:hover::after { 
+    opacity: 1;
+    height: 100%;
+    margin-left: -5px;
+}
+.list2 li a::before { 
+    position: absolute;
+    content: "";
+    width: 2px;
+    height: 0;
+    top: 0;
+    right: -8px;
+    opacity: 0;
+    transition: 0.7s ease-in-out;
+    background: linear-gradient(135deg, #00F2A9 0%, #00A3FF 100%);
+    margin-left: 7px;
+}
+
+.list2 li a:hover::before { 
+    opacity: 1;
+    height: 100%;
+}
+.list3{
+    list-style: none;
+    margin-left: 1270px;
+    margin-top: -16px;
+    transform-style: preserve-3d;
+}
+.list3 li{
+    display: inline-block;
+    margin-left: 15px;
+}
+.list3 li a  i:hover{
+transform: rotateY(180deg);
+}
+
+.list3 li a::after { 
+    position: absolute;
+    content: "";
+    width: 2px;
+    height: 0;
+    bottom: 0;
+    left: -8px;
+    opacity: 0;
+    transition: 1s ease-in-out;
+    background: linear-gradient(135deg, #00ffa2 0%, #00a2ff 100%);
+}
+
+.list3 li a:hover::after { 
+    opacity: 1;
+    height: 100%;
+    margin-left: -5px;
+}
+.list3 li a::before { 
+    position: absolute;
+    content: "";
+    width: 2px;
+    height: 0;
+    top: 0;
+    right: -8px;
+    opacity: 0;
+    transition: 0.7s ease-in-out;
+    background: linear-gradient(135deg, #00F2A9 0%, #00A3FF 100%);
+    margin-left: 7px;
+}
+
+.list3 li a:hover::before { 
+    opacity: 1;
+    height: 100%;
+}
+hr{
+    margin-top: -8px;
+}
+.sec2{
+    width: 100%;
+    height: 80px;
+}
+.img1{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-left: 100px;
+    margin-top: 15px;
+}
+.div-p1{
+    width: 100px;
+    height: 50px;
+    font-size: 38px;
+   color: white;
+}
+.div-p2{
+        width: 100px;
+    height: 50px;
+    font-size: 38px;
+    color: #00F2A9;
+}
+.div-p1 p{
+    margin-left: 200px;
+    margin-top: -60px;
+}
+.div-p2 p{
+    margin-left: 317px;
+    margin-top: -50px;
+    color: #00F2A9;
+}
+.list4{
+    list-style: none;
+    margin-left: 450px;
+    margin-top: -50px;
+    position: relative;
+}
+.list4 li{
+    display: inline-block; 
+    margin-left: 50px;
+    font-size: 20px;
+}
+.list5{
+    list-style: none;
+    margin-left: 1250px;
+    margin-top: -32px;
+}
+.list5 li{
+    display: inline-block;
+    margin-left: 15px;
+    font-size: 20px;
+}
+.sec3 {
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(to right, #09f5ae, #00A3FF);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; 
+}
+.promo-text {
+    color: white;
+    font-size: 18px;
+    transition: all 0.5s ease;
+}
+
+.shop-now {
+    color: #ff3368;
+    text-decoration: underline;
+    font-weight: bold;
+    display: inline-block; 
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+    margin-left: 10px;
+}
+.shop-now:hover {
+    transform: scale(1.3);
+    color: white; 
+    letter-spacing: 1px;
+}
+.promo-text:has(.shop-now:hover) {
+    transform: scale(1.05); 
+}
+.list4 li .dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%; 
+    left: 0;
+    background-color: #ffffff; 
+    min-width: 450px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.2); 
+    padding: 20px;
+    z-index: 9999;
+    border-radius: 8px;
+    gap: 30px; 
+}
+.list4 li:hover .dropdown-content {
+    display: flex; 
+}
+.dropdown-content .column a {
+    color: #333 !important; 
+    display: block;
+    padding: 8px 0;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.dropdown-content .column a:hover {
+    color: #00F2A9 !important; 
+    padding-left: 5px;
+}
+.column h3 {
+    color: #888;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+.sec4{
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+  background-image: url(../images/Screenshot\ 2026-02-13\ 174009.png);
+}
+.div-psec4 p{
+    font-size: 30px;
+    margin-left: 150px;
+    margin-top: 50px;
+    color: white;
+}
+.p12{
+    color: white;
+    font-size: 44px;
+    font-style: bold;
+    padding-top: 270px;
+    padding-left: 250px;
+}
+.p13{
+ color: #00F2A9;
+    font-size: 44px;
+    font-style: bold;
+    padding-top: -300px;
+    padding-left: 380px;
+}
+.div-p13{
+    margin-top: -50px;
+}
+.p14{
+    color: rgba(255, 255, 255, 0.753);
+    font-size: 45px;
+    padding-left: 150px;
+}
+.p15{
+    color: #179670;
+    padding-left: 130px;
+    font-size: 22px;
+}
+.div-p15{
+    width: 520px;
+    text-align: center;
+    padding-top: 10px;
+}
+.btn1{
+    color: white;
+   background-color: #00F2A9;
+   width: 160px;
+   height: 72px;
+   border-radius: 11px;
+   font-size: 27px;
+margin-top: 26px;
+margin-left: 250px;
+cursor: pointer;
+}
+.btn1:hover{
+  background-color: #00a2ff;
+}
+/*  */
+/* الأب: الكارد الكبير */
+.sec5{
+    width: 100%;
+    height: 490px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+.sec5 h1{
+    color: white;
+    font-size: 27px;
+}
+.fashion-card {
+    position: relative;
+    width: 350px;         /* العرض كمثال */
+    height: 450px;        /* الطول كمثال */
+    border-radius: 8px;   /* حواف دائرية خفيفة زي الفيديو */
+    overflow: hidden;     /* كبسولة سحرية: تمنع الصورة لما تكبر إنها تخرج بره حدود الكارد */
+    cursor: pointer;
+    text-align: center;
+   background-size: cover;
+   background-image: url(../images/Screenshot\ 2026-03-02\ 150107.png);
+}
+.ppp,.pppp,.ppppp{
+    color: white;
+    font-size: 19px;
+    padding-top: 150px;
+}
+
+/* الصورة الأساسية */
+.fashion-card .card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    /* عشان الصورة متتمطش وتملى المكان صح */
+    transition: transform 0.6s ease; /* سرعة ونعومة تكبير الصورة */
+}
+
+/* التريك الأول: تأثير زوم الصورة لجوه عند الهوفر */
+.fashion-card:hover .card-img {
+    transform: scale(1.08); /* تكبير الصورة بنسبة 8% فقط بشكل احترافي */
+}
+
+/* حاوية النصوص والطبقة الغامقة */
+.fashion-card .card-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;  /* لتوسيط الكلام في النص */
+    z-index: 2;
+    
+    /* التريك الثاني: التدرج الأسود اللي تحت الكلام عشان يبان ويدي شياكة */
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.4) 60%, transparent 100%);
+}
+
+/* عنوان الكارد */
+.card-title {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+/* زرار Shop Now في الحالة العادية */
+.shop-now-btn {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom: 2px solid #ffffff; /* الخط الأبيض اللي تحت الكلمة */
+    padding-bottom: 4px;
+    
+    /* حركتها في العادي بتكون مخفية ومزقوقة لتحت */
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* التريك الثالث: ظهور الزرار وصعوده لفوق عند الهوفر */
+.fashion-card:hover .shop-now-btn {
+    opacity: 1;
+    transform: translateY(0); /* بيرجع لمكانه الطبيعي فيظهر كأنه طلع من تحت لفوق */
+}
+.shop-now-btn:hover {
+    color: #4a9bff; 
+    border-color: #534aff;
+}
+/*  */
+
+.sec6{
+    width:1500px ;
+    height:100vh ;
+    margin-left: 80px;
+    margin: auto;
+    transform-style: preserve-3d;
+}
+.p44{
+    color: white;
+    font-size: 32px;
+}
+.list7{
+    list-style: none;
+    margin-left: 900px;
+    margin-top: -30px;
+}
+.list7 li{
+    display: inline-block;
+    margin-left: 25px;
+    font-size: 30px;
+}
+.gg{
+    color: #00F2A9;
+}
+.line2{
+    height: 2.7px;
+    width: 100px;
+    background: linear-gradient(to right, #09f5ae, #00A3FF);
+    margin-left: 1000px;
+    margin-top: -5px;
+    position: absolute;
+    z-index: 10000;
+}
+.sec6 hr{
+    position: relative;
+}
+.div-ar i{
+    font-size: 33px;
+    color: white;
+    cursor: pointer;
+}
+.div-ar{
+    margin-left: ;
+    margin-top: 280px;
+}
+.div-ar i:hover{
+    color: #00F2A9;
+}
+.div-ar2 i{
+    font-size: 33px;
+    color: white;
+    cursor: pointer;
+}
+.div-ar2{
+    margin-left:1470px ;
+ margin-top: -10px;
+}
+.div-ar2 i:hover{
+    color: #00F2A9;
+}
+.sec6 .cardd1{
+    width: 330px;
+    height: 420px;
+    margin-left: 15px;
+    margin-top: -240px;
+    overflow: hidden;
+    float: left;
+      background-image: url(../images/Screenshot\ 2026-02-17\ 131419.png);
+    background-size: cover;
+    transition: transform 0.3s ease;
+    display: inline-block;
+    position: relative;
+    perspective: 10000px;
+}
+.cardd1:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+.front11, .back11 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    backface-visibility: hidden; /* أهم خاصية: بتخفي الوش لما الضهر يظهر والعكس */
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); /* نعومة الحركة */
+    border-radius: 12px; /* حواف دائرية خفيفة للشياكة */
+    overflow: hidden;    /* عشان الصورة متطلعش برة الحواف الدائرية */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* ظل للكارت */
+}
+.front11 img, .back11 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.front11 {
+    transform: rotateY(0deg);
+    z-index: 2;
+}
+
+.back11 {
+    transform: rotateY(180deg);
+    background-color: #1e222b;
+}
+
+.cardd1:hover .front11 {
+    transform: rotateY(-180deg);
+}
+
+.cardd1:hover .back11 {
+    transform: rotateY(0deg);
+}
+
+.cardd1:hover .front12 {
+    transform: rotateY(-180deg);
+}
+
+.cardd1:hover .back12 {
+    transform: rotateY(0deg);
+}
+
+.cardd1::after {
+    content: "⭐ 7 / 10";
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffc107;
+    color: #000;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 0 0 10px 10px;
+    white-space: nowrap;
+    transition: top 0.4s ease-out;
+    z-index: 10;
+}
+
+.cardd1:hover::after {
+    top: 0;
+}
+
+.cardd1:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+.card-actions {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-size: 16px;
+    color: #222;
+    transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+    background-color: #ff3368;
+    color: #fff;
+}
+
+.sec6 .cardd2 {
+    width: 330px;
+    height: 420px;
+    margin-left: 25px;
+    margin-top: -240px;
+    overflow: hidden;
+    float: left;
+    background-image: url(../images/Screenshot\ 2026-02-24\ 233942.png);
+    background-size: cover;
+    transition: transform 0.3s ease;
+    display: inline-block;
+    position: relative;
+    perspective: 10000px;
+}
+
+.cardd2:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+.front12, .back12 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    backface-visibility: hidden;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.front12 img, .back12 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.front12 {
+    transform: rotateY(0deg);
+    z-index: 2;
+}
+
+.back12 {
+    transform: rotateY(180deg);
+    background-color: #1e222b;
+}
+
+.cardd2:hover .front12 {
+    transform: rotateY(-180deg);
+}
+
+.cardd2:hover .back12 {
+    transform: rotateY(0deg);
+}
+
+.cardd2::after {
+    content: "⭐ 8/ 10";
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffc107;
+    color: #000;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 0 0 10px 10px;
+    white-space: nowrap;
+    transition: top 0.4s ease-out;
+    z-index: 10;
+}
+
+.cardd2:hover::after {
+    top: 0;
+}
+.cardd2:hover::after {
+    top: 0; /
+}
+.cardd2:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+.sec6 .cardd3{
+    width: 330px;
+    height: 420px;
+    margin-left: 70px;
+    margin-top: -240px;
+    overflow: hidden;
+    float: left;
+    background-image: url(../images/Screenshot\ 2026-02-24\ 233819.png);
+    background-size: cover;
+    transition: transform 0.3s ease;
+    display: inline-block;
+    position: relative;
+    perspective: 10000px;
+}
+.cardd3:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+.front13, .back13 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    backface-visibility: hidden; /* أهم خاصية: بتخفي الوش لما الضهر يظهر والعكس */
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); /* نعومة الحركة */
+    border-radius: 12px; /* حواف دائرية خفيفة للشياكة */
+    overflow: hidden;    /* عشان الصورة متطلعش برة الحواف الدائرية */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* ظل للكارت */
+}
+
+/* 3. التحكم في الصور جوه الكارت (عشان متكبرش وتبوظ الدنيا) */
+.front13 img, .back13 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* بتخلي الصورة تملى الكارت بالظبط ومن غير ما ت Compress أو تPixel */
+}
+
+/* 4. إعدادات الوش والضهر في الحالة العادية والـ Hover */
+.front13 {
+    transform: rotateY(0deg); /* الوش باصص لينا عادي */
+    z-index: 2;
+}
+
+.back13 {
+    transform: rotateY(180deg); /* الضهر لافف ومستخبي ورا */
+    background-color: #1e222b;  /* خلفية غامقة احتياطي نفس لون موقعك */
+}
+
+/* 5. حركة اللف لما تقف بالماوس على الكارت */
+.cardd3:hover .front13 {
+    transform: rotateY(-180deg); /* الوش يلف لورا */
+}
+
+.cardd3:hover .back13 {
+    transform: rotateY(0deg); /* الضهر يلف ويظهر قدامنا */
+}
+.cardd3:hover .front13 {
+    transform: rotateY(-180deg); /* الوش يلف لورا */
+}
+
+.cardd3:hover .back13 {
+    transform: rotateY(0deg); /* الضهر يلف ويظهر قدامنا */
+}
+.cardd3::after {
+    content: "⭐ 8.5 / 10"; /* النص الذي يظهر */
+    position: absolute;
+    top: -50px; /* مكان البداية خارج البطاقة من الأعلى */
+    left: 50%;
+    transform: translateX(-50%); /* لتوسيط العنصر أفقيًا */
+    
+    background-color: #ffc107; /* اللون الأصفر كما في الصورة */
+    color: #000;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 0 0 10px 10px; /* حواف دائرية من الأسفل فقط */
+    
+    white-space: nowrap; /* لمنع النص من الانقسام */
+    transition: top 0.4s ease-out; /* لتحديد سرعة ونوع حركة النزول */
+    z-index: 10; /* لضمان ظهوره فوق الصورة */
+}
+
+/* تأثير الـ Hover - الحركة */
+.cardd3:hover::after {
+    top: 0; /* ينزل التقييم ليلامس حافة البطاقة العلوية */
+}
+
+/* تأثير إضافي (اختياري) لتكبير البطاقة قليلاً عند الهوفر */
+.cardd3:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+.sec6 .cardd4{
+    width: 330px;
+    height: 420px;
+    margin-left: 40px;
+    margin-top: -240px;
+    overflow: hidden;
+    float: left;
+   background-image: url(../images/Screenshot\ 2026-05-08\ 165816.png);
+    background-size: cover;
+    transition: transform 0.3s ease;
+    display: inline-block;
+    position: relative;
+    perspective: 10000px;
+}
+.cardd4:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+.front14, .back14 {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    backface-visibility: hidden;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    border-radius: 12px; 
+    overflow: hidden;   
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); 
+}
+.front14 img, .back14 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+.front14 {
+    transform: rotateY(0deg); 
+    z-index: 2;
+}
+.back14{
+    transform: rotateY(180deg); 
+    background-color: #1e222b; 
+}
+.cardd4:hover .front14{
+    transform: rotateY(-180deg);
+}
+.cardd4:hover .back14 {
+    transform: rotateY(0deg); 
+}
+.cardd4:hover .front14 {
+    transform: rotateY(-180deg); 
+}
+.cardd4:hover .back14 {
+    transform: rotateY(0deg); 
+}
+.cardd4::after {
+    content: "⭐ 9.5 / 10";
+    position: absolute;
+    top: -50px; 
+    left: 50%;
+    transform: translateX(-50%); 
+    background-color: #ffc107; 
+    color: #000;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 0 0 10px 10px; 
+    white-space: nowrap; 
+    transition: top 0.4s ease-out; 
+    z-index: 10; 
+}
+.cardd4:hover::after {
+    top: 0; 
+}
+.cardd4:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+.div-cap1{
+width: 250px;
+height: 140px;
+margin-left: 100px;
+}
+.div-cap1 .p49{
+color: rgba(255, 255, 255, 0.638);
+font-size: 26px;
+
+}
+.p50{
+    color: #16a77b;
+    font-size: 22px;
+}
+.p51{
+       color: #16a77b;
+    font-size: 22px;
+    text-decoration: line-through;
+    margin-top: 60px;
+    margin-left: 190px;
+}
+.p49:hover{
+    color: #00F2A9;
+}
+
+.div-cap2{
+width: 250px;
+height: 140px;
+margin-left: 530px;
+margin-top: -55px;
+}
+.div-cap2 .p440{
+color: rgba(255, 255, 255, 0.638);
+font-size: 26px;
+}
+.p500{
+    color: #16a77b;
+    font-size: 22px;
+    margin-left: -22px;
+}
+.p511{
+       color: #16a77b;
+    font-size: 22px;
+    text-decoration: line-through;
+  margin-top: -110px;
+    margin-left: 600px;
+}
+.p440:hover{
+    color: #00F2A9;
+}
+.div-cap3{
+width: 250px;
+height: 140px;
+margin-left: 890px;
+margin-top: -55px;
+}
+.div-cap3 .p4400{
+color: rgba(255, 255, 255, 0.638);
+font-size: 26px;
+
+}
+.p5000{
+    color: #16a77b;
+    font-size: 22px;
+    margin-left: -24px;
+}
+.p5111{
+       color: #16a77b;
+    font-size: 22px;
+    text-decoration: line-through;
+  margin-top: -110px;
+    margin-left: 940px;
+}
+.p4400:hover{
+    color: #00F2A9;
+}
+.div-cap4{
+width: 250px;
+height: 140px;
+margin-left: 1190px;
+margin-top: -55px;
+}
+.div-cap4 .p44000{
+color: rgba(255, 255, 255, 0.638);
+font-size: 26px;
+
+}
+.p50000{
+    color: #16a77b;
+    font-size: 22px;
+    margin-left: -24px;
+}
+
+.p51111{
+       color: #16a77b;
+    font-size: 22px;
+    text-decoration: line-through;
+  margin-top: -110px;
+    margin-left: 1260px;
+}
+.p44000:hover{
+    color: #00F2A9;
+}
+.sec7{
+    width: 100%px;
+    height: 380px;
+        background: linear-gradient(to right, #059b6e, #026097);
+        margin-top: 50px;
+        position: relative;
+}
+.sec7 h1{
+    font-size: 41px;
+    color: white;
+    text-align: center;
+padding-top: 12px;
+}
+
+.div-p7{
+    width: 500px;
+    height: 120px;
+    text-align: center;
+    margin-left: 520px;
+    margin-top: 20px;
+}
+.div-p7 p{
+    color: rgba(255, 228, 196, 0.786);
+    font-size: 18px;
+}
+.img22{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-left: 600px;
+}
+.divh .p1{
+   color: white;
+    font-size: 15px;
+    margin-left: 710px;
+    margin-top: -60px;
+}
+.divh .p2{
+   color: white;
+    font-size: 15px;
+    margin-left: 710px;
+    margin-top: 10px;
+}
+.over-lay2{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: black;
+    opacity: 0.3;
+}
+.div-i33 i{
+    color: white;
+    cursor: pointer;
+    font-size: 35px;
+    margin-left: 1100px;
+    z-index: 10000000;
+}
+.div-i33{
+    margin-top: -70px;
+}
+.div-i34 i{
+    color: white;
+    cursor: pointer;
+    font-size: 35px;
+    z-index: 10000000;
+    margin-left: 400px;
+}
+.div-i34{
+    margin-top: -50px;
+}
+.div-i33 i:hover{
+    color: #00F2A9;
+}
+.div-i34 i:hover{
+    color: #00F2A9;
+}
+.hrr hr{
+    margin-top: 170px;
+}
+.sec8{
+width: 100%;
+    height: 650px;
+    margin-top: 60px;
+    text-align: center;
+    position: relative;
+}
+.sec8 h1{
+font-size: 49px;
+color: rgba(255, 255, 255, 0.874);
+}
+.sec8 .card11{
+    width: 310px;
+    height: 420px;
+    margin-left: 50px;
+    margin-top: -240px;
+    overflow: hidden;
+    float: left;
+    background-image: url(../images/Screenshot\ 2026-03-02\ 030545.png);
+    background-size: cover;
+    transition: transform 0.3s ease;
+    display: inline-block;
+    position: relative;
+}
+.card11 {
+    position: relative;
+    overflow: hidden;
+}
+.card11 .card-action {
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease-in-out;
+    margin-left: -180px;
+    transform: translateY(20px);
+}
+.card11:hover .card-action {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.card22 {
+    position: relative;
+    overflow: hidden;
+}
+.card22 .card-action {
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease-in-out;
+    margin-left: -180px;
+    transform: translateY(20px);
+}
+.card22:hover .card-action {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.card33 {
+    position: relative;
+    overflow: hidden;
+}
+.card33 .card-action {
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease-in-out;
+    margin-left: -180px;
+    transform: translateY(20px);
+}
+.card33:hover .card-action {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.card44 {
+    position: relative;
+    overflow: hidden;
+}
+.card44 .card-action {
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease-in-out;
+    margin-left: -180px;
+    transform: translateY(20px);
+}
+
+.card44:hover .card-action {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+.card-action {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+     position: absolute;
+    top: 87%;
+    left: 87%;
+    transform: translate(-50%, -50%); 
+}
+.action-btn {
+    cursor: pointer;
+    background: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 50%;
+    transition: 0.2s;
+}
+.action-btn:hover {
+    background-color: #ff0055; 
+    color: #fff;
+}
+
+.card11 img {
+    width: 100%; /* لملء البطاقة */
+    display: block; /* لإزالة الفراغ أسفل الصورة */
+    transition: 0.3s; /* تأثير ناعم عند تكبير الصورة */
+}
+
+/* تصميم الـ Badge باستخدام After */
+.card11::after {
+    content: "⭐ 8.5 / 10"; /* النص الذي يظهر */
+    position: absolute;
+    top: -50px; /* مكان البداية خارج البطاقة من الأعلى */
+    left: 50%;
+    transform: translateX(-50%); /* لتوسيط العنصر أفقيًا */
+    
+    background-color: #ffc107; /* اللون الأصفر كما في الصورة */
+    color: #000;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 0 0 10px 10px; /* حواف دائرية من الأسفل فقط */
+    
+    white-space: nowrap; /* لمنع النص من الانقسام */
+    transition: top 0.4s ease-out; /* لتحديد سرعة ونوع حركة النزول */
+    z-index: 10; /* لضمان ظهوره فوق الصورة */
+}
+
+/* تأثير الـ Hover - الحركة */
+.card11:hover::after {
+    top: 0; /* ينزل التقييم ليلامس حافة البطاقة العلوية */
+}
+
+/* تأثير إضافي (اختياري) لتكبير البطاقة قليلاً عند الهوفر */
+.card11:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+.card22 img {
+    width: 100%;
+    display: block;
+    transition: 0.3s;
+}
+
+.card22::after {
+    content: "⭐ 8.5 / 10";
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffc107;
+    color: #000;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 0 0 10px 10px;
+    white-space: nowrap;
+    transition: top 0.4s ease-out;
+    z-index: 10;
+}
+
+.card22:hover::after {
+    top: 0;
+}
+
+.card22:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+.card33 img {
+    width: 100%;
+    display: block;
+    transition: 0.3s;
+}
+
+.card33::after {
+    content: "⭐ 8.5 / 10";
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffc107;
+    color: #000;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 0 0 10px 10px;
+    white-space: nowrap;
+    transition: top 0.4s ease-out;
+    z-index: 10;
+}
+
+.card33:hover::after {
+    top: 0;
+}
+
+.card33:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+.card44 img {
+    width: 100%;
+    display: block;
+    transition: 0.3s;
+}
+
+.card44::after {
+    content: "⭐ 8.5 / 10";
+    position: absolute;
+    top: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffc107;
+    color: #000;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 0 0 10px 10px;
+    white-space: nowrap;
+    transition: top 0.4s ease-out;
+    z-index: 10;
+}
+
+.card44:hover::after {
+    top: 0;
+}
+
+.card44:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
+
+.card44::after img {
+    width: 100%;
+    display: block;
+    transition: 0.3s;
+}
+.sec8 .card22{
+    width: 310px;
+    height: 420px;
+    margin-left: 50px;
+    margin-top: -240px;
+    overflow: hidden;
+    float: left;
+    background-image: url(../images/Screenshot\ 2026-02-24\ 233905.png);
+    background-size: cover;
+    transition: transform 0.3s ease;
+    display: inline-block;
+    position: relative;
+}
+
+.sec8 .card33{
+    width: 310px;
+    height: 420px;
+    margin-left: 50px;
+    margin-top: -240px;
+    overflow: hidden;
+    float: left;
+    background-image: url(../images/Screenshot\ 2026-03-02\ 030450.png);
+    background-size: cover;
+    transition: transform 0.3s ease;
+    display: inline-block;
+    position: relative;
+}
+.sec8 .card44{
+    width: 310px;
+    height: 420px;
+    margin-left: 50px;
+    margin-top: -240px;
+    overflow: hidden;
+    float: left;
+    background-image: url(../images/Screenshot\ 2026-03-02\ 030418.png);
+    background-size: cover;
+    transition: transform 0.3s ease;
+    display: inline-block;
+    position: relative;
+}
+.div-i44 i{
+    color: white;
+    font-size: 36px;
+    margin-left: -1470px;
+        margin-top: 250px;
+        cursor: pointer;
+}
+.div-i88 i{
+    color: white;
+      font-size: 36px;
+      margin-top: -15px;
+      cursor: pointer;
+}
+.div-i44 i:hover{
+    color: #00F2A9;
+}
+.div-i88 i:hover{
+    color: #00F2A9
+}
+.sec9{
+    width:90% ;
+    height:820px ;
+    margin: auto;
+}
+.head22{
+    text-align: center;
+    font-size: 40px;
+color: white;
+margin-top: 30px;
+}
+.div-s7{
+    width: 400px;
+    height: 500px;
+    margin-left: 30px;
+    margin-top: 50px;
+    float: left;
+    background-image: url(../images/Screenshot\ 2026-05-05\ 004026.png);
+    background-size: cover;
+}
+.div-s7:hover{
+    transform: scale(1.1,1.1);
+    transition: 1s;
+}
+.divv-s7{
+    width: 400px;
+    height: 500px;
+    margin-left: 30px;
+    margin-top: 50px;
+    float: left;
+    background-image: url(../images/Screenshot\ 2026-02-24\ 233453.png);
+    background-size: cover;
+    margin-left: 480px;
+    margin-top: -920px;
+}
+.divv-s7:hover{
+    transform: scale(1.1,1.1);
+    transition: 1s;
+}
+.divvv-s7{
+    width: 400px;
+    height: 500px;
+    margin-left: 30px;
+    margin-top: 50px;
+    float: left;
+     background-image: url(../images/Screenshot\ 2026-02-24\ 233406.png);
+    background-size: cover;
+      margin-left: 920px;
+    margin-top: -930px;
+}
+.divvv-s7:hover{
+    transform: scale(1.1,1.1);
+    transition: 1s;
+}
+.divpp22{
+    width: 600px;
+    height: 400px;
+    margin-top: 560px;
+}
+.p22{
+    color: white;
+    padding-top: 30px;
+    padding-left: 30px;
+    font-size: 20px;
+}
+.p23{
+    color:rgb(25, 124, 244);
+    padding-top: 20px;
+    padding-left: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+.p24{
+    color: white;
+    padding-top: 20px;
+    padding-left: 15px;
+    font-size: 18px;
+}
+.div-p24{
+    width: 475px;
+    height: 70px;
+}
+.p25{
+padding-top: 20px;
+padding-left: 15px;
+color: rgb(67, 67, 241);
+font-size: 20px;
+text-decoration: underline;
+cursor: pointer;
+}
+
+.divpp22{
+    width: 600px;
+    height: 400px;
+    margin-top: 560px;
+}
+.p22{
+    color: white;
+    padding-top: 30px;
+    padding-left: 30px;
+}
+.p23{
+    color:rgb(25, 124, 244);
+    padding-top: 20px;
+    padding-left: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+.p24{
+    color: white;
+    padding-top: 20px;
+    padding-left: 15px;
+    font-size: 18px;
+}
+.div-p24{
+    width: 475px;
+    height: 70px;
+}
+.p25{
+padding-top: 20px;
+padding-left: 15px;
+color: rgb(67, 67, 241);
+font-size: 20px;
+text-decoration: underline;
+cursor: pointer;
+}
+
+.divpp2200{
+    width: 600px;
+    height: 400px;
+    margin-top: -400px;
+    margin-left: 500px;
+}
+.p2200{
+    color: white;
+    padding-top: 30px;
+    padding-left: 30px;
+    font-size: 20px;
+}
+.p2300{
+    color:rgb(25, 124, 244);
+    padding-top: 20px;
+    padding-left: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+.p2400{
+    color: white;
+    padding-top: 20px;
+    padding-left: 15px;
+    font-size: 18px;
+}
+.div-p2400{
+    width: 475px;
+    height: 70px;
+}
+.p2500{
+padding-top: 20px;
+padding-left: 15px;
+color: rgb(67, 67, 241);
+font-size: 20px;
+text-decoration: underline;
+cursor: pointer;
+}
+.divpp22000{
+    width: 600px;
+    height: 400px;
+    margin-top: -400px;
+    margin-left: 970px;
+}
+.p22000{
+    color: white;
+    padding-top: 30px;
+    padding-left: 30px;
+    font-size: 20px;
+}
+.p23000{
+    color:rgb(25, 124, 244);
+    padding-top: 20px;
+    padding-left: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+.divpp22000:hover .p23000{
+    color: #00F2A9;
+}
+.divpp2200:hover .p2300{
+   color: #00F2A9;
+}
+.divpp22:hover .p23{
+   color: #00F2A9;
+}
+.p24000{
+    color: white;
+    padding-top: 20px;
+    padding-left: 15px;
+    font-size: 18px;
+}
+.div-p24000{
+    width: 475px;
+    height: 70px;
+}
+.p25000{
+padding-top: 20px;
+padding-left: 15px;
+color: rgb(67, 67, 241);
+font-size: 20px;
+text-decoration: underline;
+cursor: pointer;
+}
+.sec10{
+    width: 100%;
+    height: 350px;
+    margin-top: 60px;
+display: flex;         
+    flex-direction: row;  
+    gap: 20px;             
+    justify-content: flex-start; 
+    direction: rtl;
+    margin-left: -120px;
+}
+.icon-window {
+  position: relative;
+  width: 50px;       
+  height: 50px;      
+  margin: 20px auto 0 auto; 
+  overflow: hidden; 
+}
+.nav-icon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.default-icon {
+  color: #ffffff;
+  transform: translateY(0);
+}
+.hover-icon {
+  color: #ff2525; 
+  transform: translateY(100%); 
+}
+.delivery-card:hover .default-icon {
+  transform: translateY(-100%); 
+}
+.delivery-card:hover .hover-icon {
+  transform: translateY(0); 
+}
+.delivery-card {
+  width: 300px;
+  height: 300px;
+  padding: 30px 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;   
+  align-items: center;     
+  justify-content: center;
+  text-align: center;
+  gap: 15px;                
+  cursor: pointer;
+}
+.card-text {
+  color: #ffffff;
+  font-size: 16px;
+  margin: 0;
+}
+.read-more {
+  color: #0076ff; 
+  text-decoration: none;
+}
+/*  */
+.end{
+    width: 100%;
+    height: 700px;
+    margin-top: 150px;
+    background: linear-gradient(135deg, #00f2a951 0%, #00a2ff4a 100%);
+}
+.last-p{
+    color: white;
+    font-size: 28px;
+    margin-top: 50px;
+    margin-left: 180px;
+}
+.last-p2{
+      color: white;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-left: 180px;
+}
+::placeholder{
+    font-size: 22px;
+    padding-left: 10px;
+}
+form{
+    margin-left: 650px;
+    margin-top: -60px;
+}
+input{
+    height: 45px;
+    width: 400px;
+}
+.last-btn{
+    width: 180px;
+    height: 60px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+  background: linear-gradient(135deg, #00F2A9 0%, #00A3FF 100%);color: white;
+    margin-left: 1070px;
+}
+.last-btn:hover{
+transform: scale(1.1,1.1);
+transition: .5s;
+}
+a:hover{
+color:  #00F2A9 ;
+}
+i:hover{
+    color:  #00F2A9 ;
+}
+.div-btn2{
+    margin-top: -50px;
+}
+.diviconn{
+    margin-left: 1350px;
+    margin-top: -50px;
+}
+.diviconn i{
+ color: rgba(255, 255, 255, 0.753);
+    font-size: 25px;
+    margin-left: 15px;
+    cursor: pointer;
+}
+.diviconn i:hover{
+  color: #1be8aba2;
+transform: scale(1.1,1.1);
+transition: 0.5s;
+}
+.line{
+    width: 87%;
+    height: 0.5px;
+    background-color: rgba(255, 255, 255, 0.684);
+    margin: auto;
+    margin-top: 10px;
+}
+.line22{
+    width: 87%;
+    height: 0.5px;
+    background-color: rgba(255, 255, 255, 0.684);
+    margin: auto;
+    margin-top: 40px;
+}
+.imgdiv{
+    background-image: url(../images/Screenshot\ 2026-02-06\ 175848.png);
+    background-size: cover;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-left: 150px;
+    margin-top: 100px;
+}
+.pimg{
+    color: white;
+    font-size: 28px;
+    margin-left: 240px;
+    margin-top: -50px;
+}
+.pimg2{
+    color:  #00f2a9af;
+    font-size: 28px;
+    margin-left: 320px;
+    margin-top: -32px;
+}
+.p600{
+    color: white;
+    font-size: 22px;
+    margin-left: 480px;
+    margin-top: -50px;
+}
+.p601{
+    color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 484px;
+    margin-top: 50px;
+}
+.p602{
+        color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 484px;
+    margin-top: 20px;
+}
+.p603{
+            color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 484px;
+    margin-top: 20px;
+}
+.p604{
+            color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 484px;
+    margin-top: 20px;
+}
+.p605{
+            color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 484px;
+    margin-top: 20px;
+}
+
+.p400{
+       color: white;
+    font-size: 22px;
+    margin-left: 700px;
+    margin-top: -240px;
+}
+.p401{
+     color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 710px;
+    margin-top: 50px; 
+}
+.p402{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 710px;
+    margin-top: 20px;
+}
+.p403{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 710px;
+    margin-top: 20px;
+}
+.p404{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 710px;
+    margin-top: 20px;
+}
+.p405{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 710px;
+    margin-top: 20px;
+}
+.p300{
+       color: white;
+    font-size: 22px;
+    margin-left: 950px;
+    margin-top: -240px;
+}
+.p301{
+     color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 970px;
+    margin-top: 50px; 
+}
+.p302{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 970px;
+    margin-top: 20px;
+}
+.p303{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 970px;
+    margin-top: 20px;
+}
+.p304{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 970px;
+    margin-top: 20px;
+}
+.p305{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 970px;
+    margin-top: 20px;
+}
+.do1{
+    display: inline-block; /* مهمة جداً عشان الـ transform يشتغل على النصوص صح */
+  transition: transform 0.3s ease;
+  margin-top: 20px;
+ 
+}
+.do2{
+    display: inline-block; /* مهمة جداً عشان الـ transform يشتغل على النصوص صح */
+  transition: transform 0.3s ease;
+   margin-left: -250px;
+}
+.do3{
+    display: inline-block; /* مهمة جداً عشان الـ transform يشتغل على النصوص صح */
+  transition: transform 0.3s ease;
+  margin-left: -200px;
+ 
+}
+.do4{
+    display: inline-block; /* مهمة جداً عشان الـ transform يشتغل على النصوص صح */
+  transition: transform 0.3s ease;
+  margin-left: 50px;
+}
+.p0:hover{
+transform: scale(1.1);
+text-decoration: underline;
+cursor: pointer;
+}
+
+.p200{
+       color: white;
+    font-size: 22px;
+    margin-left: 1220px;
+    margin-top: -240px;
+}
+.p201{
+     color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 1220px;
+    margin-top: 50px; 
+}
+.p202{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 1220px;
+    margin-top: 20px;
+}
+.p203{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 1220px;
+    margin-top: 20px;
+}
+.p204{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 1220px;
+    margin-top: 20px;
+}
+.p205{
+       color: rgba(255, 255, 255, 0.726);
+    font-size: 15px;
+    margin-left: 1220px;
+    margin-top: 20px;
+}
+.last-p20{
+background: linear-gradient(135deg, #00F2A9 0%, #00A3FF 100%);
+    text-align: center;
+    margin-top: 100px;
+}
+.divi{
+    width: 25px;
+    height: 20px;
+margin-top: 250px;
+margin-left: -30px;
+}
+.divi i{
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+.divii i{
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+.divi i:hover{
+    color: aquamarine;
+}
+.divii i:hover{
+    color: aquamarine;
+}
+.divii{
+        width: 25px;
+    height: 20px;
+margin-left: 1380px;
+}
+.item1{
+      width: 325px;
+    height: 400px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: 1s;
+}
+
+/* الأنيماشن اللي بتعمل نبض للقلب */
+@keyframes heartbeat {
+  0% {
+    transform: scale(1);
+  }
+  20% {
+    transform: scale(1.3);
+  }
+  40% {
+    transform: scale(1);
+  }
+  60% {
+    transform: scale(1.3);
+  }
+  80% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.pulsing-heart {
+  display: inline-block; /* مهمة جداً عشان الـ transform يشتغل صح */
+  animation: heartbeat 1.2s infinite ease-in-out;
+  color: red; /* لو حابب تظبط اللون الأحمر بتاعه */
+}
+
+
+
+
+
+
+
+
